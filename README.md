@@ -1,16 +1,14 @@
-## Hi there 👋
+## Rodrigo Najar
 
-<!--
-**roroal23/roroal23** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+CS student @ UPM · Research trainee @ Ontology Engineering Group (OEG)
 
-Here are some ideas to get you started:
+Working on LLM evaluation infrastructure on the Magerit supercomputer —
+vLLM, SLURM, Weights & Biases, Python.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Interests:** NLP · HPC · AI · systems programming 
+
+**Languages:** C · C++ · Python · Java  
+
+Member of IEEE-HKN (Nu Beta Chapter, UPM)
+
+[LinkedIn](https://linkedin.com/in/rodrigonajar) · Madrid, España
